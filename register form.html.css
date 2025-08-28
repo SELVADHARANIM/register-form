@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Register</title>
+    </head>
+    <body>
+        <center >
+       <h1>SELVA Academy🚀</h1>
+       <H3>Traning| Tech news | Freshers Guide</H3>
+       <p>Empowering young developers to level up their skills through traning in software development technologies</p>
+       <hr>
+       <h1>Registration Form</h1>
+       <form>
+        <table >
+            <tr>
+                <td>NAME:   </td><td><input type="text" placeholder="Enter your name"></input></td>
+            </tr>
+            <tr>
+                <td>AGE:</td>
+                <td>
+                <input type="number" placeholder="Enter your age">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    GENDER:
+                </td>
+                <td>
+                    <input type="radio" name="GENDER">MALE
+                    <input type="radio" name="GENDER">FEMALE
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    EMAIL:
+                </td>
+                <td>
+                    <input type="text" placeholder="Enter your EMAIL"
+                </td>
+            </tr>
+            <tr>
+                <td>
+                  SELECT A COURSE: 
+                </td>
+                <td>
+                    <select>
+                        <option>Full Stack Development</option>
+                        <option>Python Programming</option>
+                        <option> Java</option>
+                        <option>C++</option>
+                    </select>
+                </td>
+                <tr>
+                <td>
+                    UPLOAD YOUR RESUME:
+                </td>
+                <td>
+                    <input type="file">
+                </td>
+                <tr>
+                    <td>
+                        <input type="submit">
+                        <input type="Reset">
+                    </td>
+                </tr>
+        </table>
+       </form>
+       <hr>
+       <p>
+        <a href="index.html">HOME/</a>
+        <a href="https://www.instagram.com/accounts/login/?hl=en">Instragram/</a>
+        <a href=" https://errormakesclever.com/fullstac...">Youtube</a>
+    </p>
+    </center>
+    </body>
+</html>
